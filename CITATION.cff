@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this educational prototype, please cite the repository and review the references in README.md."
+title: "NeuroWeave: The Computational Mind Lab"
+authors:
+  - family-names: Das
+    given-names: Pritidipa
+    affiliation: Independent student project
+version: 1.0.0
+date-released: 2026-12-08
+type: software
+url: https://github.com/PRITIDIPADAS/neuro
+abstract: "An interactive educational prototype for leaky integrate-and-fire neural dynamics, a simplified Hebbian plasticity rule, code-switched text feature exploration, and local CSV auditing."
