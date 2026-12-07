@@ -15,6 +15,8 @@ NeuroWeave is built for **NeuroQuest 2026: Exploring the Science of the Mind**. 
 - **Scientific notes:** [docs/SCIENCE.md](./docs/SCIENCE.md)
 - **Judge demo script:** [docs/DEMO_SCRIPT.md](./docs/DEMO_SCRIPT.md)
 
+- https://pritidipadas.github.io/neuro/
+
 ## Run locally
 
 The app is browser-based and requires no package installation, API key, login, or backend.
